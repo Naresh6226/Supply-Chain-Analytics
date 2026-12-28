@@ -1,0 +1,3 @@
+Model,MAPE
+Naive Baseline,28.17247838828692
+Exponential Smoothing,15.059643310053167

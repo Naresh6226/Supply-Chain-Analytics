@@ -1,0 +1,5 @@
+,Column,Total_Records,Failed_Records,Missing_Records,Average_Difference,Maximum_Difference
+0,manufacturing_cost_usd,163200,129894,0,0.6089462977858451,38.0
+1,total_cost_usd,163200,133501,0,0.7861262628599845,48.0
+2,gross_profit_usd,163200,105836,0,1.2314995416663395,128.0
+3,net_profit_usd,163200,109637,0,1.2369368615194862,128.0

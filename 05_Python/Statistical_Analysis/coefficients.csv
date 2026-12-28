@@ -1,0 +1,10 @@
+,Feature,Coefficient
+0,automation_level_percent,0.27624999441049525
+1,ai_adoption_percent,-0.49836271362137574
+2,robotics_adoption_percent,-0.035097771216973696
+3,capacity_utilization_percent,-0.018158486190656582
+4,supply_chain_disruption_score,-0.01139738017247498
+5,defect_rate_percent,-0.34437486464925565
+6,gdp_growth_percent,2.2234979152404866
+7,inflation_rate_percent,6.949917480269864
+8,consumer_demand_index,1.196828243761957
