@@ -1,0 +1,17 @@
+DECLARE @SQL NVARCHAR(MAX) = N'';
+
+SELECT @SQL = @SQL +
+    N'UPDATE ' +
+    QUOTENAME(TABLE_SCHEMA) + N'.' +
+    QUOTENAME(TABLE_NAME) +
+    N' SET ' + QUOTENAME(COLUMN_NAME) +
+    N' = NULLIF(LTRIM(RTRIM(' +
+    QUOTENAME(COLUMN_NAME) +
+    N')), '''');' + CHAR(10)
+
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_SCHEMA = 'cln'
+AND DATA_TYPE IN
+    ('varchar', 'nvarchar', 'char', 'nchar');
+
+EXEC sp_executesql @SQL;
