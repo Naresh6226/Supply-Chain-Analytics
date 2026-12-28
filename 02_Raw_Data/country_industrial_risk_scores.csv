@@ -1,0 +1,1021 @@
+year,country,region,supply_chain_risk_score,geopolitical_risk_score,currency_volatility_score,energy_security_score,climate_disruption_score,overall_risk_level
+2000,Pakistan,South Asia,39.6,12.83,32.9,50.91,23.05,Medium
+2001,Pakistan,South Asia,23.34,59.74,21.71,45.92,24.62,Medium
+2002,Pakistan,South Asia,53.81,49.05,57.64,57.04,50.51,Low
+2003,Pakistan,South Asia,47.51,31.3,55.3,58.83,70.39,High
+2004,Pakistan,South Asia,45.19,78.67,39.54,36.88,59.52,Low
+2005,Pakistan,South Asia,29.32,45.86,56.97,64.13,55.76,High
+2006,Pakistan,South Asia,57.08,16.97,61.06,44.11,34.65,Medium
+2007,Pakistan,South Asia,16.18,40.84,52.39,65.73,79.58,Medium
+2008,Pakistan,South Asia,54.73,26.51,32.59,88.49,59.15,Medium
+2009,Pakistan,South Asia,18.19,20.15,26.39,87.37,81.98,Low
+2010,Pakistan,South Asia,16.45,35.33,48.64,89.09,76.95,Low
+2011,Pakistan,South Asia,61.55,64.98,31.04,41.48,88.03,High
+2012,Pakistan,South Asia,69.49,38.99,46.63,74.05,23.48,Medium
+2013,Pakistan,South Asia,66.71,64.36,34.97,56.45,62.45,Medium
+2014,Pakistan,South Asia,16.76,21.02,48.83,71.08,60.79,High
+2015,Pakistan,South Asia,44.25,47.82,73.84,65.75,78.42,Medium
+2016,Pakistan,South Asia,41.92,45.97,44.69,36.15,88.01,High
+2017,Pakistan,South Asia,56.3,43.73,62.79,48.93,72.95,High
+2018,Pakistan,South Asia,41.31,48.97,46.87,80.6,48.54,High
+2019,Pakistan,South Asia,38.59,18.59,55.95,90.58,82.37,Low
+2020,Pakistan,South Asia,71.21,11.52,69.26,32.8,48.67,Medium
+2021,Pakistan,South Asia,58.24,12.12,21.24,73.48,78.15,Low
+2022,Pakistan,South Asia,36.13,76.58,67.08,47.03,23.44,Low
+2023,Pakistan,South Asia,18.78,15.5,80.98,73.05,79.69,Low
+2024,Pakistan,South Asia,56.93,45.36,77.77,51.21,56.54,Low
+2025,Pakistan,South Asia,69.04,46.79,34.2,32.73,22.05,High
+2026,Pakistan,South Asia,17.98,53.47,55.3,54.47,25.33,Medium
+2027,Pakistan,South Asia,33.18,19.98,82.01,91.35,32.32,Low
+2028,Pakistan,South Asia,17.77,70.83,71.25,38.86,49.59,Medium
+2029,Pakistan,South Asia,60.9,26.1,73.8,94.68,25.47,Medium
+2030,Pakistan,South Asia,66.7,35.39,72.03,45.37,87.96,Low
+2031,Pakistan,South Asia,68.61,36.56,51.91,66.88,64.77,Low
+2032,Pakistan,South Asia,41.19,45.05,49.63,40.43,79.05,Low
+2033,Pakistan,South Asia,46.34,47.25,28.44,77.72,50.27,Medium
+2034,Pakistan,South Asia,31.41,12.07,75.04,83.85,28.53,Low
+2035,Pakistan,South Asia,67.81,12.16,64.42,58.18,65.53,Medium
+2036,Pakistan,South Asia,43.99,78.25,81.13,83.07,51.97,High
+2037,Pakistan,South Asia,42.35,18.22,79.91,85.49,40.11,Medium
+2038,Pakistan,South Asia,15.79,59.21,25.63,88.84,87.82,Medium
+2039,Pakistan,South Asia,23.23,47.59,32.55,39.24,62.59,High
+2040,Pakistan,South Asia,23.79,25.27,21.82,36.31,83.27,Medium
+2041,Pakistan,South Asia,69.12,56.2,47.67,90.97,46.43,Low
+2042,Pakistan,South Asia,62.03,32.46,62.74,56.19,30.46,Medium
+2043,Pakistan,South Asia,30.33,38.71,74.21,52.22,80.35,High
+2044,Pakistan,South Asia,43.83,34.62,41.2,36.63,67.1,Medium
+2045,Pakistan,South Asia,21.12,59.37,83.16,62.87,61.62,High
+2046,Pakistan,South Asia,49.25,16.7,41.8,89.4,52.57,High
+2047,Pakistan,South Asia,64.95,12.92,31.14,46.25,81.59,High
+2048,Pakistan,South Asia,64.9,37.91,40.13,49.6,50.09,Low
+2049,Pakistan,South Asia,63.93,72.76,26.43,92.83,89.32,Medium
+2050,Pakistan,South Asia,63.02,30.75,83.94,57.35,61.78,Medium
+2000,India,South Asia,47.13,72.62,46.77,55.9,54.24,Low
+2001,India,South Asia,48.16,66.79,53.03,71.34,59.35,High
+2002,India,South Asia,32.92,58.93,59.34,49.71,66.72,Medium
+2003,India,South Asia,28.57,23.91,53.71,47.36,67.59,Low
+2004,India,South Asia,58.26,62.04,78.22,50.67,78.28,High
+2005,India,South Asia,31.84,66.04,70.92,50.71,82.38,Low
+2006,India,South Asia,67.22,36.49,61.4,62.77,74.06,High
+2007,India,South Asia,70.93,15.63,77.77,90.92,56.37,Low
+2008,India,South Asia,52.2,63.75,35.22,71.91,89.07,High
+2009,India,South Asia,19.09,53.8,26.72,39.9,60.38,High
+2010,India,South Asia,47.32,36.53,37.07,47.73,62.49,Low
+2011,India,South Asia,22.06,53.78,78.76,65.37,77.27,High
+2012,India,South Asia,59.28,53.14,45.91,42.31,89.92,Medium
+2013,India,South Asia,51.68,30.05,82.9,51.71,21.54,High
+2014,India,South Asia,70.5,30.59,68.58,56.16,82.0,Low
+2015,India,South Asia,32.48,64.21,34.53,55.89,75.31,Medium
+2016,India,South Asia,48.15,18.19,81.08,67.45,25.92,Medium
+2017,India,South Asia,19.32,55.52,39.96,58.41,39.27,Low
+2018,India,South Asia,47.95,77.4,22.78,52.38,62.27,High
+2019,India,South Asia,17.47,18.79,56.88,39.16,38.99,Medium
+2020,India,South Asia,73.91,25.81,44.17,90.19,58.31,Medium
+2021,India,South Asia,50.49,17.75,40.93,85.34,61.29,High
+2022,India,South Asia,63.0,76.78,44.07,69.48,66.35,High
+2023,India,South Asia,49.83,30.12,30.56,54.73,39.29,High
+2024,India,South Asia,34.52,37.32,32.6,92.06,46.53,High
+2025,India,South Asia,37.97,41.66,61.49,92.72,27.7,Medium
+2026,India,South Asia,29.32,60.9,70.1,35.23,54.48,High
+2027,India,South Asia,20.89,75.48,37.38,78.21,54.42,Medium
+2028,India,South Asia,36.27,17.43,84.8,43.48,58.82,Medium
+2029,India,South Asia,53.63,45.81,22.82,91.19,53.62,Medium
+2030,India,South Asia,44.05,25.81,68.62,78.34,72.44,Low
+2031,India,South Asia,51.89,20.98,37.92,91.36,54.04,Medium
+2032,India,South Asia,38.93,18.58,62.02,45.95,33.52,Medium
+2033,India,South Asia,68.45,65.11,29.64,39.26,86.44,High
+2034,India,South Asia,58.84,69.86,42.68,47.84,70.11,High
+2035,India,South Asia,23.4,12.7,60.0,47.59,53.49,Medium
+2036,India,South Asia,73.98,42.12,51.33,49.35,30.67,Low
+2037,India,South Asia,52.33,65.61,28.76,72.06,26.63,High
+2038,India,South Asia,52.51,37.6,36.28,44.87,20.92,High
+2039,India,South Asia,23.21,38.74,46.87,60.99,51.74,High
+2040,India,South Asia,26.24,46.76,32.88,56.65,23.9,High
+2041,India,South Asia,57.03,17.81,64.15,68.68,55.94,High
+2042,India,South Asia,61.68,37.68,54.16,90.21,81.49,Low
+2043,India,South Asia,56.12,11.83,34.11,52.37,89.35,Medium
+2044,India,South Asia,22.49,55.11,44.81,50.31,78.71,High
+2045,India,South Asia,44.56,40.13,33.21,42.73,72.08,Low
+2046,India,South Asia,22.23,32.01,31.41,61.5,85.01,Medium
+2047,India,South Asia,59.42,47.89,53.64,84.84,82.0,Low
+2048,India,South Asia,33.98,18.37,33.98,49.1,68.82,High
+2049,India,South Asia,60.94,22.31,50.61,78.6,48.67,High
+2050,India,South Asia,52.4,49.19,81.72,42.31,22.83,Low
+2000,China,East Asia,54.76,74.87,46.87,76.39,23.36,High
+2001,China,East Asia,24.66,44.5,55.03,35.49,50.72,High
+2002,China,East Asia,62.73,51.62,32.13,85.95,60.21,High
+2003,China,East Asia,19.08,62.2,77.71,83.16,83.89,Low
+2004,China,East Asia,35.77,34.41,69.23,68.29,42.67,Low
+2005,China,East Asia,42.67,63.71,44.33,78.86,87.22,Low
+2006,China,East Asia,57.89,28.31,46.94,32.58,83.04,High
+2007,China,East Asia,33.59,36.87,46.11,60.7,57.12,High
+2008,China,East Asia,43.06,71.74,30.15,58.09,52.72,Low
+2009,China,East Asia,48.25,71.93,58.11,66.64,83.53,Low
+2010,China,East Asia,26.04,17.96,57.58,44.85,41.52,Low
+2011,China,East Asia,19.08,69.31,72.67,80.32,77.86,High
+2012,China,East Asia,25.25,23.82,40.85,44.38,24.89,Low
+2013,China,East Asia,52.55,53.07,67.66,45.84,80.57,Medium
+2014,China,East Asia,44.05,33.54,20.29,53.62,61.1,High
+2015,China,East Asia,31.86,15.89,41.47,72.5,43.29,Low
+2016,China,East Asia,18.19,37.26,36.63,33.9,73.58,Medium
+2017,China,East Asia,62.21,48.34,23.57,36.51,30.08,High
+2018,China,East Asia,74.96,17.71,70.02,83.25,45.75,Medium
+2019,China,East Asia,35.37,29.31,51.5,54.47,35.4,High
+2020,China,East Asia,21.85,33.2,79.2,39.39,75.1,Low
+2021,China,East Asia,69.04,63.78,33.39,89.36,68.37,Medium
+2022,China,East Asia,43.83,31.46,64.09,61.35,40.71,High
+2023,China,East Asia,36.27,55.51,78.26,91.45,72.02,High
+2024,China,East Asia,23.87,53.75,53.13,42.46,85.49,Medium
+2025,China,East Asia,38.47,34.11,54.12,51.92,23.71,Medium
+2026,China,East Asia,59.39,10.08,48.87,78.24,42.84,Medium
+2027,China,East Asia,27.28,52.02,66.94,37.06,69.67,Low
+2028,China,East Asia,50.02,64.36,46.33,63.36,57.37,High
+2029,China,East Asia,38.54,13.69,70.29,49.34,23.07,Medium
+2030,China,East Asia,15.97,53.71,22.68,69.56,69.89,Medium
+2031,China,East Asia,31.63,54.01,60.75,69.0,71.66,Medium
+2032,China,East Asia,67.89,65.54,24.86,71.2,23.42,Medium
+2033,China,East Asia,16.29,57.2,59.8,68.94,70.88,Low
+2034,China,East Asia,35.49,50.6,21.38,43.67,38.66,Medium
+2035,China,East Asia,61.45,69.28,61.68,31.8,67.37,Medium
+2036,China,East Asia,71.58,23.8,60.66,74.45,52.14,High
+2037,China,East Asia,40.2,14.43,64.89,89.89,40.05,Low
+2038,China,East Asia,20.24,78.21,32.22,81.17,69.7,High
+2039,China,East Asia,56.8,64.57,33.53,68.25,37.33,Low
+2040,China,East Asia,52.39,18.09,48.26,57.06,63.66,High
+2041,China,East Asia,63.01,50.08,24.65,35.59,20.11,High
+2042,China,East Asia,36.61,76.47,61.8,58.13,77.73,Low
+2043,China,East Asia,25.07,30.3,82.41,70.55,26.99,Medium
+2044,China,East Asia,35.88,42.24,74.72,32.39,33.37,Low
+2045,China,East Asia,43.27,57.33,24.06,60.87,63.5,High
+2046,China,East Asia,21.94,59.09,61.92,32.77,57.71,Medium
+2047,China,East Asia,44.18,19.77,72.42,53.29,23.25,Medium
+2048,China,East Asia,70.6,46.25,32.6,89.37,54.54,Medium
+2049,China,East Asia,65.88,38.58,78.95,78.08,37.48,Medium
+2050,China,East Asia,69.52,55.58,71.84,42.77,57.5,Low
+2000,United States,North America,72.67,74.31,28.87,44.31,42.27,Low
+2001,United States,North America,17.42,43.34,42.9,49.33,81.65,Medium
+2002,United States,North America,46.1,75.62,72.32,87.84,53.92,Medium
+2003,United States,North America,23.37,49.33,77.79,57.89,49.32,High
+2004,United States,North America,45.06,34.32,22.28,35.39,43.01,Medium
+2005,United States,North America,61.32,62.25,29.73,88.06,82.19,Low
+2006,United States,North America,51.06,62.16,48.99,73.7,23.96,High
+2007,United States,North America,58.8,26.31,57.23,67.91,38.99,Medium
+2008,United States,North America,58.46,37.13,75.36,81.47,24.56,Low
+2009,United States,North America,60.78,41.1,51.76,73.92,71.05,Medium
+2010,United States,North America,16.5,53.89,45.05,52.33,30.69,Medium
+2011,United States,North America,23.89,74.65,81.11,35.74,72.06,Medium
+2012,United States,North America,51.52,45.69,35.87,83.19,84.81,Medium
+2013,United States,North America,27.57,56.76,63.61,65.84,21.86,High
+2014,United States,North America,68.25,21.36,56.76,81.21,47.15,Medium
+2015,United States,North America,39.59,68.67,23.94,37.05,26.35,Low
+2016,United States,North America,30.35,53.59,71.9,31.13,26.69,Medium
+2017,United States,North America,51.51,25.22,66.88,35.42,32.32,Medium
+2018,United States,North America,28.93,29.86,31.78,32.07,27.27,High
+2019,United States,North America,59.45,20.38,70.75,82.68,89.51,Low
+2020,United States,North America,69.76,60.68,44.55,86.37,32.93,High
+2021,United States,North America,65.84,34.96,69.15,47.83,49.17,High
+2022,United States,North America,51.27,46.8,43.78,49.28,24.09,Low
+2023,United States,North America,54.88,22.39,35.51,35.08,62.97,Low
+2024,United States,North America,19.75,15.81,32.1,54.63,74.52,Medium
+2025,United States,North America,25.75,63.86,78.44,56.04,41.82,High
+2026,United States,North America,61.88,28.14,46.87,33.03,46.29,Medium
+2027,United States,North America,22.48,29.75,54.86,78.51,47.26,Medium
+2028,United States,North America,67.68,27.86,79.52,72.33,62.91,High
+2029,United States,North America,44.14,56.62,56.77,70.9,41.97,Medium
+2030,United States,North America,32.21,58.99,27.76,42.16,86.09,Medium
+2031,United States,North America,67.73,76.96,72.7,93.2,39.22,Medium
+2032,United States,North America,28.25,77.53,20.83,53.72,65.08,High
+2033,United States,North America,42.44,51.27,75.47,37.19,43.44,High
+2034,United States,North America,26.35,77.89,78.42,90.05,35.51,Low
+2035,United States,North America,23.73,24.87,41.67,86.81,31.08,Low
+2036,United States,North America,36.78,24.83,81.17,56.96,33.81,Low
+2037,United States,North America,64.57,69.33,46.91,92.42,45.83,Low
+2038,United States,North America,72.13,31.38,64.26,78.76,27.37,Medium
+2039,United States,North America,23.01,40.45,82.18,32.09,56.09,High
+2040,United States,North America,15.77,65.25,75.34,85.98,61.57,Medium
+2041,United States,North America,22.62,49.03,51.83,67.72,73.64,High
+2042,United States,North America,70.69,67.79,27.38,51.68,80.56,Medium
+2043,United States,North America,63.6,30.27,65.69,90.75,33.64,Medium
+2044,United States,North America,50.08,78.36,30.16,52.42,34.48,High
+2045,United States,North America,56.4,20.86,25.45,57.46,76.82,Low
+2046,United States,North America,62.27,69.24,53.19,94.76,84.84,Medium
+2047,United States,North America,66.08,20.2,74.68,80.46,43.77,High
+2048,United States,North America,60.16,25.74,34.42,87.62,25.61,Low
+2049,United States,North America,63.47,33.28,81.37,67.28,53.45,High
+2050,United States,North America,54.79,57.05,80.8,87.09,60.49,Low
+2000,Germany,Europe,54.24,79.58,62.13,45.79,57.42,Medium
+2001,Germany,Europe,32.51,17.61,48.74,42.39,28.41,Low
+2002,Germany,Europe,56.84,61.3,56.24,42.1,89.42,Medium
+2003,Germany,Europe,55.68,11.47,56.05,53.99,86.8,High
+2004,Germany,Europe,45.31,56.97,72.35,64.68,85.97,High
+2005,Germany,Europe,74.09,65.16,82.71,35.2,76.51,Medium
+2006,Germany,Europe,32.84,66.76,26.68,55.93,52.31,High
+2007,Germany,Europe,18.15,14.07,68.41,86.24,35.58,Medium
+2008,Germany,Europe,39.33,28.91,73.75,55.98,46.97,High
+2009,Germany,Europe,69.96,58.94,54.78,44.64,54.56,Low
+2010,Germany,Europe,36.54,57.64,35.88,43.34,74.81,Medium
+2011,Germany,Europe,56.3,15.73,46.47,53.1,75.38,High
+2012,Germany,Europe,37.44,25.47,64.5,71.69,49.42,Low
+2013,Germany,Europe,44.1,27.63,47.18,38.94,54.67,Low
+2014,Germany,Europe,69.12,38.77,80.43,41.46,55.31,Medium
+2015,Germany,Europe,43.54,79.9,47.78,90.85,89.17,High
+2016,Germany,Europe,27.0,35.71,35.34,38.93,46.48,Low
+2017,Germany,Europe,44.6,74.91,49.47,88.09,44.66,Low
+2018,Germany,Europe,28.27,35.93,57.7,82.68,88.22,High
+2019,Germany,Europe,45.74,48.03,48.49,42.4,54.63,Medium
+2020,Germany,Europe,21.8,12.69,70.54,56.21,62.01,Medium
+2021,Germany,Europe,56.12,44.99,37.56,37.07,61.38,Medium
+2022,Germany,Europe,65.56,37.91,63.92,79.81,41.15,Medium
+2023,Germany,Europe,40.63,30.72,83.6,56.13,46.53,High
+2024,Germany,Europe,28.31,56.99,32.06,33.4,63.95,High
+2025,Germany,Europe,39.47,47.2,52.4,91.25,74.01,Low
+2026,Germany,Europe,69.52,45.52,54.5,94.81,23.79,Low
+2027,Germany,Europe,37.73,43.34,68.93,64.14,38.3,High
+2028,Germany,Europe,38.58,71.5,64.96,37.47,28.66,Low
+2029,Germany,Europe,69.86,57.68,65.35,60.04,60.47,Low
+2030,Germany,Europe,73.42,38.69,67.4,92.19,66.41,Low
+2031,Germany,Europe,67.32,54.33,25.13,68.96,55.33,Medium
+2032,Germany,Europe,30.83,44.65,76.27,92.58,27.73,High
+2033,Germany,Europe,70.49,61.99,78.56,63.75,55.49,Low
+2034,Germany,Europe,38.52,42.89,60.28,54.16,82.79,High
+2035,Germany,Europe,34.85,71.9,29.1,59.28,64.32,High
+2036,Germany,Europe,24.7,59.1,21.45,63.89,61.16,Medium
+2037,Germany,Europe,41.57,43.74,38.3,79.32,50.65,Medium
+2038,Germany,Europe,26.62,50.81,61.42,35.48,39.77,Low
+2039,Germany,Europe,41.77,66.89,62.25,59.2,87.95,Medium
+2040,Germany,Europe,66.24,65.89,59.47,42.36,67.9,High
+2041,Germany,Europe,59.18,77.85,51.54,38.19,41.51,Medium
+2042,Germany,Europe,46.75,35.22,62.61,74.02,71.71,Medium
+2043,Germany,Europe,25.77,47.13,48.0,45.95,56.07,Low
+2044,Germany,Europe,25.81,47.12,40.67,38.27,62.82,Low
+2045,Germany,Europe,21.82,39.72,60.93,94.17,73.79,Medium
+2046,Germany,Europe,53.74,51.52,38.68,64.39,79.86,High
+2047,Germany,Europe,22.88,10.22,72.31,40.84,68.48,Medium
+2048,Germany,Europe,28.2,72.96,51.5,40.01,57.04,Medium
+2049,Germany,Europe,30.13,25.13,46.28,70.05,36.98,Low
+2050,Germany,Europe,15.52,76.08,64.88,86.62,44.07,High
+2000,Japan,East Asia,57.72,56.01,49.06,66.56,52.63,Low
+2001,Japan,East Asia,74.11,56.41,70.95,49.76,28.47,High
+2002,Japan,East Asia,66.3,66.12,60.77,40.35,64.72,High
+2003,Japan,East Asia,30.51,32.32,56.34,71.32,86.18,Medium
+2004,Japan,East Asia,29.69,50.61,28.37,58.74,35.14,Low
+2005,Japan,East Asia,53.32,11.93,64.42,44.05,41.08,Medium
+2006,Japan,East Asia,70.04,34.27,60.78,93.3,85.67,Low
+2007,Japan,East Asia,49.47,62.21,46.04,47.33,47.31,Low
+2008,Japan,East Asia,69.39,10.62,72.11,74.42,42.26,Medium
+2009,Japan,East Asia,35.51,67.24,22.27,76.72,58.42,High
+2010,Japan,East Asia,49.34,18.58,70.69,73.24,26.53,High
+2011,Japan,East Asia,72.75,16.93,43.19,53.5,59.17,High
+2012,Japan,East Asia,22.1,78.46,72.31,69.15,30.76,Medium
+2013,Japan,East Asia,15.15,72.64,57.1,35.22,52.16,Medium
+2014,Japan,East Asia,30.3,11.27,52.74,78.57,22.63,Medium
+2015,Japan,East Asia,55.75,63.47,78.76,89.87,29.51,Medium
+2016,Japan,East Asia,30.03,64.4,24.5,44.01,54.78,High
+2017,Japan,East Asia,55.03,14.92,24.56,31.04,20.94,High
+2018,Japan,East Asia,57.2,16.1,80.17,69.64,60.51,Medium
+2019,Japan,East Asia,38.56,67.22,80.24,51.18,69.64,Medium
+2020,Japan,East Asia,69.26,12.06,57.23,80.74,20.59,Medium
+2021,Japan,East Asia,61.39,21.99,38.85,49.92,50.83,Medium
+2022,Japan,East Asia,59.19,73.59,24.18,93.07,38.59,Low
+2023,Japan,East Asia,61.19,74.99,68.86,41.94,25.31,High
+2024,Japan,East Asia,22.86,29.89,70.6,51.84,39.54,Medium
+2025,Japan,East Asia,62.11,55.34,30.12,65.84,39.09,Medium
+2026,Japan,East Asia,22.56,37.02,74.58,83.53,88.31,Low
+2027,Japan,East Asia,41.39,40.29,58.14,51.88,61.99,Medium
+2028,Japan,East Asia,32.02,30.64,40.13,37.38,61.08,High
+2029,Japan,East Asia,47.48,66.07,29.76,77.42,22.08,High
+2030,Japan,East Asia,37.31,19.14,51.09,55.47,88.55,Low
+2031,Japan,East Asia,40.81,74.3,48.57,48.15,40.79,High
+2032,Japan,East Asia,29.83,78.41,40.65,34.08,65.96,Low
+2033,Japan,East Asia,36.01,47.19,32.67,74.59,45.88,Medium
+2034,Japan,East Asia,27.45,59.8,58.25,42.65,54.44,Low
+2035,Japan,East Asia,37.95,10.5,49.01,94.81,53.34,Low
+2036,Japan,East Asia,27.52,39.24,29.49,83.22,70.43,Medium
+2037,Japan,East Asia,40.09,52.83,32.99,42.32,40.95,Low
+2038,Japan,East Asia,42.99,21.84,26.12,55.95,62.4,Medium
+2039,Japan,East Asia,64.01,44.78,72.67,77.75,47.88,Low
+2040,Japan,East Asia,72.35,14.85,70.56,35.35,41.03,High
+2041,Japan,East Asia,48.15,54.38,70.74,33.35,55.66,High
+2042,Japan,East Asia,68.18,28.76,37.76,78.28,68.3,Medium
+2043,Japan,East Asia,32.25,60.56,72.21,76.23,52.5,Low
+2044,Japan,East Asia,64.87,67.19,51.0,73.28,64.44,High
+2045,Japan,East Asia,50.29,71.81,82.24,51.63,86.42,Low
+2046,Japan,East Asia,54.01,26.77,44.14,81.65,50.9,Low
+2047,Japan,East Asia,24.86,35.75,84.99,46.18,87.18,High
+2048,Japan,East Asia,33.31,63.56,64.07,72.19,55.36,Low
+2049,Japan,East Asia,22.04,53.5,67.55,32.88,29.34,Medium
+2050,Japan,East Asia,62.68,55.57,81.77,36.74,46.59,Low
+2000,United Kingdom,Europe,42.83,33.31,84.8,54.23,27.31,High
+2001,United Kingdom,Europe,23.35,28.84,57.86,73.6,74.8,Medium
+2002,United Kingdom,Europe,40.27,56.63,33.31,90.52,39.56,High
+2003,United Kingdom,Europe,43.28,35.5,26.07,87.23,35.5,High
+2004,United Kingdom,Europe,26.91,34.48,32.78,47.24,39.72,Low
+2005,United Kingdom,Europe,21.3,19.26,65.62,64.52,38.96,Medium
+2006,United Kingdom,Europe,40.86,51.91,55.21,59.68,29.43,High
+2007,United Kingdom,Europe,64.33,55.96,83.75,87.42,49.48,Low
+2008,United Kingdom,Europe,20.19,53.44,43.03,88.98,56.25,Low
+2009,United Kingdom,Europe,61.29,65.81,56.61,41.0,89.83,Medium
+2010,United Kingdom,Europe,62.08,46.98,43.44,32.77,64.63,Medium
+2011,United Kingdom,Europe,22.16,63.44,24.59,88.15,78.34,High
+2012,United Kingdom,Europe,36.26,13.14,74.53,89.62,20.63,Medium
+2013,United Kingdom,Europe,28.17,64.88,45.01,91.93,57.65,Medium
+2014,United Kingdom,Europe,70.35,57.43,52.7,30.68,23.76,Medium
+2015,United Kingdom,Europe,61.33,16.1,41.91,40.07,21.02,Low
+2016,United Kingdom,Europe,18.02,29.87,37.11,89.58,67.32,High
+2017,United Kingdom,Europe,73.56,19.25,76.84,43.76,66.02,Low
+2018,United Kingdom,Europe,18.33,72.44,31.33,80.33,66.16,High
+2019,United Kingdom,Europe,35.65,14.97,48.28,35.51,72.12,Low
+2020,United Kingdom,Europe,23.0,25.01,45.26,36.36,25.1,High
+2021,United Kingdom,Europe,48.91,28.37,79.25,63.6,25.91,Low
+2022,United Kingdom,Europe,31.53,28.39,48.94,87.56,70.36,High
+2023,United Kingdom,Europe,24.12,78.36,50.55,33.08,64.81,High
+2024,United Kingdom,Europe,32.2,10.07,69.18,80.6,64.7,Medium
+2025,United Kingdom,Europe,45.23,46.32,74.63,55.95,56.83,Low
+2026,United Kingdom,Europe,58.55,75.32,78.9,65.04,45.26,Medium
+2027,United Kingdom,Europe,54.47,32.48,28.79,44.43,33.1,High
+2028,United Kingdom,Europe,17.81,53.93,73.02,80.02,74.61,Low
+2029,United Kingdom,Europe,34.59,13.95,84.17,71.35,29.09,Low
+2030,United Kingdom,Europe,69.81,30.73,36.79,68.27,23.59,High
+2031,United Kingdom,Europe,60.48,63.4,28.13,56.65,81.05,Medium
+2032,United Kingdom,Europe,50.18,64.79,59.45,72.05,35.89,Low
+2033,United Kingdom,Europe,20.45,13.03,53.57,33.98,76.79,High
+2034,United Kingdom,Europe,73.5,54.47,58.14,58.71,30.79,High
+2035,United Kingdom,Europe,22.81,17.63,46.51,93.43,37.9,High
+2036,United Kingdom,Europe,24.03,49.82,59.66,31.42,29.48,Low
+2037,United Kingdom,Europe,41.0,57.06,43.29,72.35,59.63,High
+2038,United Kingdom,Europe,22.88,71.32,63.33,46.96,51.21,High
+2039,United Kingdom,Europe,24.31,12.82,39.87,30.01,76.47,High
+2040,United Kingdom,Europe,69.5,32.86,47.57,71.89,47.71,High
+2041,United Kingdom,Europe,64.98,31.3,59.66,86.39,29.33,High
+2042,United Kingdom,Europe,50.12,19.08,82.65,66.08,41.97,High
+2043,United Kingdom,Europe,47.09,63.53,73.37,50.11,73.03,High
+2044,United Kingdom,Europe,41.13,78.89,69.45,75.52,67.51,Medium
+2045,United Kingdom,Europe,44.13,21.73,21.81,94.99,88.65,Medium
+2046,United Kingdom,Europe,30.75,49.96,68.52,91.8,20.42,Low
+2047,United Kingdom,Europe,29.41,69.3,42.09,85.52,78.76,High
+2048,United Kingdom,Europe,29.06,49.83,36.34,73.94,74.02,Low
+2049,United Kingdom,Europe,32.03,25.88,78.56,63.47,86.87,Low
+2050,United Kingdom,Europe,69.88,75.75,47.25,70.54,77.49,High
+2000,France,Europe,21.62,74.77,68.28,86.52,55.06,High
+2001,France,Europe,39.24,14.33,22.0,70.02,59.09,Medium
+2002,France,Europe,63.2,25.76,46.07,75.98,23.17,Medium
+2003,France,Europe,33.25,18.29,56.51,70.46,55.78,Low
+2004,France,Europe,48.11,77.83,27.74,86.42,30.48,High
+2005,France,Europe,28.54,28.31,35.3,77.12,87.59,Low
+2006,France,Europe,67.35,28.42,67.43,41.21,70.01,High
+2007,France,Europe,45.55,22.13,80.3,92.18,41.61,Low
+2008,France,Europe,19.97,17.33,56.98,80.86,66.78,High
+2009,France,Europe,52.24,22.59,40.41,51.84,38.73,Medium
+2010,France,Europe,58.32,15.66,39.94,69.45,75.25,High
+2011,France,Europe,41.97,10.09,66.31,38.53,37.85,High
+2012,France,Europe,29.75,37.41,79.38,38.04,83.01,High
+2013,France,Europe,71.24,46.87,45.14,68.72,50.96,High
+2014,France,Europe,50.77,77.96,77.99,33.56,72.47,Medium
+2015,France,Europe,53.46,67.45,37.96,89.67,34.8,High
+2016,France,Europe,35.06,34.89,22.25,45.08,33.13,High
+2017,France,Europe,64.73,27.36,71.03,48.65,75.85,Medium
+2018,France,Europe,35.29,78.88,30.54,51.75,28.15,High
+2019,France,Europe,71.91,16.77,73.05,93.59,85.02,Medium
+2020,France,Europe,29.16,48.67,46.99,44.06,63.2,Medium
+2021,France,Europe,15.77,24.29,66.08,32.71,33.35,High
+2022,France,Europe,23.67,30.62,32.29,87.11,40.56,Medium
+2023,France,Europe,51.26,51.37,61.99,69.22,52.23,High
+2024,France,Europe,74.51,30.56,64.48,65.97,66.74,Low
+2025,France,Europe,16.92,78.51,52.15,74.54,32.49,Low
+2026,France,Europe,26.37,41.0,70.47,51.25,67.9,High
+2027,France,Europe,23.63,74.18,83.45,47.04,85.26,High
+2028,France,Europe,33.69,51.99,64.06,73.06,29.39,Medium
+2029,France,Europe,46.75,32.86,31.36,31.57,52.85,High
+2030,France,Europe,19.51,11.34,81.09,53.01,89.17,Medium
+2031,France,Europe,70.39,43.16,30.74,66.22,62.92,Medium
+2032,France,Europe,71.32,51.43,35.37,68.64,27.36,Medium
+2033,France,Europe,33.53,45.41,78.53,61.57,53.22,High
+2034,France,Europe,37.39,19.89,22.21,74.77,29.5,High
+2035,France,Europe,36.37,11.5,64.73,64.52,37.17,Low
+2036,France,Europe,24.72,73.37,73.61,69.66,82.71,Medium
+2037,France,Europe,42.95,71.61,56.2,54.38,50.32,Low
+2038,France,Europe,41.11,45.15,43.96,69.55,67.75,Low
+2039,France,Europe,67.94,16.34,66.44,45.17,57.63,High
+2040,France,Europe,17.89,48.21,20.63,70.72,71.33,High
+2041,France,Europe,31.12,13.61,75.23,68.94,56.74,High
+2042,France,Europe,34.82,17.6,34.77,30.19,24.72,Low
+2043,France,Europe,16.45,22.34,42.53,51.15,36.8,Medium
+2044,France,Europe,58.4,60.72,73.22,47.4,62.23,Low
+2045,France,Europe,68.94,14.94,31.31,50.62,60.86,Medium
+2046,France,Europe,45.82,25.06,82.52,60.94,73.55,Medium
+2047,France,Europe,55.81,61.62,30.22,44.88,49.03,Low
+2048,France,Europe,37.0,60.25,60.02,57.83,84.78,Low
+2049,France,Europe,69.29,48.74,75.27,68.96,52.91,Medium
+2050,France,Europe,56.63,33.5,32.37,64.07,31.18,Medium
+2000,Brazil,Latin America,42.36,39.29,63.58,72.43,86.33,High
+2001,Brazil,Latin America,38.04,54.79,46.44,65.83,62.85,Medium
+2002,Brazil,Latin America,62.95,68.67,20.81,92.05,39.71,High
+2003,Brazil,Latin America,23.17,54.12,61.58,45.89,37.98,Low
+2004,Brazil,Latin America,33.2,44.47,82.39,91.72,64.9,Medium
+2005,Brazil,Latin America,71.19,66.88,44.41,80.58,20.71,High
+2006,Brazil,Latin America,24.42,59.82,56.87,38.0,31.97,High
+2007,Brazil,Latin America,30.55,21.4,64.7,33.03,20.72,Low
+2008,Brazil,Latin America,18.29,46.89,65.9,72.76,85.12,Medium
+2009,Brazil,Latin America,27.56,21.51,66.52,39.16,58.29,High
+2010,Brazil,Latin America,73.41,70.69,36.34,61.33,70.67,Medium
+2011,Brazil,Latin America,59.83,50.37,64.53,83.7,69.0,High
+2012,Brazil,Latin America,59.52,29.36,58.05,89.72,88.63,Medium
+2013,Brazil,Latin America,71.21,27.99,49.67,39.84,56.08,Medium
+2014,Brazil,Latin America,73.84,21.02,81.72,45.48,34.06,High
+2015,Brazil,Latin America,56.76,50.35,20.5,76.14,51.31,High
+2016,Brazil,Latin America,21.63,14.35,78.24,32.07,32.48,Low
+2017,Brazil,Latin America,29.96,41.06,32.67,39.38,34.31,High
+2018,Brazil,Latin America,65.24,62.65,21.26,61.88,24.14,High
+2019,Brazil,Latin America,55.79,13.03,50.62,32.43,64.54,High
+2020,Brazil,Latin America,33.31,47.41,51.64,82.04,53.74,Low
+2021,Brazil,Latin America,50.67,64.25,49.09,67.79,31.43,Medium
+2022,Brazil,Latin America,47.26,63.7,83.83,63.42,62.68,Medium
+2023,Brazil,Latin America,42.83,43.27,31.36,91.58,27.81,Low
+2024,Brazil,Latin America,23.31,11.55,22.8,33.57,25.15,Low
+2025,Brazil,Latin America,36.04,31.53,41.02,57.04,65.71,Low
+2026,Brazil,Latin America,15.15,34.0,34.43,93.17,79.4,Medium
+2027,Brazil,Latin America,48.86,13.48,81.0,59.73,87.21,Medium
+2028,Brazil,Latin America,60.08,75.35,30.71,76.26,49.23,Medium
+2029,Brazil,Latin America,67.73,60.32,39.14,44.52,47.33,Medium
+2030,Brazil,Latin America,16.26,56.28,40.99,77.96,85.96,Medium
+2031,Brazil,Latin America,16.83,42.15,71.84,83.44,43.97,Medium
+2032,Brazil,Latin America,68.97,54.47,69.18,94.09,43.22,Medium
+2033,Brazil,Latin America,15.74,65.57,55.85,88.28,53.69,Medium
+2034,Brazil,Latin America,47.06,48.95,74.23,90.02,49.84,Medium
+2035,Brazil,Latin America,16.22,29.42,43.06,43.77,72.12,Medium
+2036,Brazil,Latin America,46.04,13.07,40.78,77.45,60.1,High
+2037,Brazil,Latin America,51.06,27.55,73.64,88.12,64.96,High
+2038,Brazil,Latin America,61.01,77.03,49.95,30.06,36.29,Low
+2039,Brazil,Latin America,51.71,38.17,27.17,60.16,48.5,High
+2040,Brazil,Latin America,26.63,13.19,63.0,59.7,58.36,High
+2041,Brazil,Latin America,47.86,21.33,50.29,63.81,31.19,Medium
+2042,Brazil,Latin America,27.12,21.61,46.1,47.29,58.73,Medium
+2043,Brazil,Latin America,30.86,38.33,55.22,37.48,68.75,Medium
+2044,Brazil,Latin America,46.35,68.13,65.07,60.32,41.65,High
+2045,Brazil,Latin America,70.39,30.37,26.3,82.72,35.37,Low
+2046,Brazil,Latin America,71.83,42.0,60.64,88.74,40.41,High
+2047,Brazil,Latin America,26.23,48.37,83.0,64.45,69.13,Medium
+2048,Brazil,Latin America,55.17,36.08,38.29,42.74,55.04,Medium
+2049,Brazil,Latin America,29.03,21.34,70.82,92.72,79.63,Medium
+2050,Brazil,Latin America,32.96,41.71,62.17,64.81,64.75,Medium
+2000,Turkey,Middle East,71.07,32.78,83.39,48.76,79.94,High
+2001,Turkey,Middle East,59.21,21.19,71.38,47.98,61.31,Low
+2002,Turkey,Middle East,50.14,70.67,78.95,33.8,38.48,Medium
+2003,Turkey,Middle East,63.24,21.95,73.45,64.61,34.18,Medium
+2004,Turkey,Middle East,40.87,79.6,49.93,85.56,37.52,Medium
+2005,Turkey,Middle East,71.44,35.36,24.72,61.21,40.65,Low
+2006,Turkey,Middle East,50.13,35.28,68.34,38.23,37.63,High
+2007,Turkey,Middle East,42.73,49.53,29.6,83.86,56.6,High
+2008,Turkey,Middle East,23.81,63.11,27.56,37.19,82.38,Medium
+2009,Turkey,Middle East,36.74,66.86,41.71,88.56,73.78,High
+2010,Turkey,Middle East,41.83,43.34,41.21,61.28,77.53,High
+2011,Turkey,Middle East,18.61,58.91,25.78,73.49,48.93,High
+2012,Turkey,Middle East,53.1,40.19,36.53,83.63,46.54,Medium
+2013,Turkey,Middle East,65.83,72.62,63.22,40.15,85.26,Medium
+2014,Turkey,Middle East,64.29,23.81,28.0,40.08,57.16,High
+2015,Turkey,Middle East,34.6,49.29,31.84,61.55,36.19,Low
+2016,Turkey,Middle East,45.48,30.83,23.91,31.09,72.54,High
+2017,Turkey,Middle East,30.56,42.89,74.6,40.89,30.6,Medium
+2018,Turkey,Middle East,71.64,64.71,36.34,55.78,68.88,Medium
+2019,Turkey,Middle East,32.49,26.73,39.8,38.59,34.0,High
+2020,Turkey,Middle East,31.61,50.02,40.81,33.05,60.2,High
+2021,Turkey,Middle East,31.17,77.44,63.61,91.79,73.87,Medium
+2022,Turkey,Middle East,57.7,60.98,61.28,50.84,40.21,High
+2023,Turkey,Middle East,65.7,57.65,60.02,94.34,27.63,High
+2024,Turkey,Middle East,67.81,78.18,55.64,47.86,26.54,Medium
+2025,Turkey,Middle East,34.28,62.86,36.49,56.98,86.86,Medium
+2026,Turkey,Middle East,15.22,12.66,63.43,43.78,46.19,Medium
+2027,Turkey,Middle East,51.13,75.63,60.65,31.94,27.96,Medium
+2028,Turkey,Middle East,43.19,70.19,57.87,65.5,54.4,Low
+2029,Turkey,Middle East,31.37,12.29,82.54,65.1,38.73,Medium
+2030,Turkey,Middle East,24.6,33.55,61.92,77.28,68.43,Medium
+2031,Turkey,Middle East,53.04,25.56,20.14,77.97,76.4,High
+2032,Turkey,Middle East,20.17,38.84,82.12,83.71,79.52,High
+2033,Turkey,Middle East,63.61,45.41,79.24,30.32,25.29,Medium
+2034,Turkey,Middle East,61.52,73.19,81.36,35.01,25.71,Medium
+2035,Turkey,Middle East,24.42,34.71,66.5,89.93,33.7,Medium
+2036,Turkey,Middle East,22.24,41.85,35.99,63.78,49.93,High
+2037,Turkey,Middle East,54.69,51.71,70.53,36.65,56.93,Medium
+2038,Turkey,Middle East,34.64,16.21,76.0,42.08,46.1,Medium
+2039,Turkey,Middle East,62.71,29.14,73.17,92.55,58.7,High
+2040,Turkey,Middle East,67.34,10.44,79.06,86.74,52.63,Medium
+2041,Turkey,Middle East,18.08,61.95,30.29,91.97,35.16,High
+2042,Turkey,Middle East,40.37,57.38,68.75,74.12,50.88,Medium
+2043,Turkey,Middle East,61.65,74.05,40.05,49.0,77.66,Low
+2044,Turkey,Middle East,63.22,77.63,84.91,34.16,32.27,Medium
+2045,Turkey,Middle East,42.63,22.12,83.8,94.08,23.94,Medium
+2046,Turkey,Middle East,67.31,30.61,46.05,81.91,40.65,Low
+2047,Turkey,Middle East,56.15,21.15,43.84,79.74,82.67,Medium
+2048,Turkey,Middle East,31.41,25.1,47.09,71.07,38.33,Medium
+2049,Turkey,Middle East,21.65,74.67,29.47,31.52,28.15,Medium
+2050,Turkey,Middle East,60.32,30.77,21.47,93.94,72.37,High
+2000,UAE,Middle East,31.31,69.48,79.25,58.14,89.34,Low
+2001,UAE,Middle East,69.73,28.36,25.6,56.02,49.0,Low
+2002,UAE,Middle East,44.03,66.68,77.26,30.51,62.13,High
+2003,UAE,Middle East,59.11,22.45,65.43,76.57,86.74,Low
+2004,UAE,Middle East,68.85,59.58,63.52,77.15,89.78,Medium
+2005,UAE,Middle East,57.25,66.69,36.21,37.42,42.39,Low
+2006,UAE,Middle East,70.6,17.26,23.83,62.06,70.5,Low
+2007,UAE,Middle East,51.6,32.56,31.21,79.75,54.18,Low
+2008,UAE,Middle East,25.67,10.95,32.99,72.84,87.84,Medium
+2009,UAE,Middle East,44.09,21.2,41.1,65.08,60.4,Medium
+2010,UAE,Middle East,24.14,40.95,31.92,51.77,65.59,High
+2011,UAE,Middle East,31.63,53.97,55.84,81.65,65.02,Low
+2012,UAE,Middle East,66.16,35.82,59.91,76.31,49.54,Low
+2013,UAE,Middle East,28.7,74.36,38.67,69.63,81.31,High
+2014,UAE,Middle East,49.39,14.61,27.25,89.25,20.0,Medium
+2015,UAE,Middle East,36.29,17.27,76.33,46.24,23.35,High
+2016,UAE,Middle East,67.21,56.35,25.62,88.95,40.49,Medium
+2017,UAE,Middle East,54.55,44.74,50.15,82.08,46.8,Low
+2018,UAE,Middle East,18.55,25.16,34.99,76.96,26.04,Low
+2019,UAE,Middle East,17.15,52.62,65.12,69.35,61.52,Medium
+2020,UAE,Middle East,71.6,45.86,67.85,30.35,76.88,High
+2021,UAE,Middle East,33.65,65.57,69.13,37.32,81.45,Medium
+2022,UAE,Middle East,67.75,28.1,60.7,57.0,36.28,Medium
+2023,UAE,Middle East,48.21,69.33,69.77,89.02,81.15,Low
+2024,UAE,Middle East,67.86,19.18,22.98,93.63,79.1,Low
+2025,UAE,Middle East,16.48,62.28,26.08,39.96,60.84,High
+2026,UAE,Middle East,18.12,37.11,79.76,90.87,49.41,High
+2027,UAE,Middle East,29.81,21.15,27.44,94.35,89.31,Medium
+2028,UAE,Middle East,66.89,62.28,35.26,91.16,75.32,High
+2029,UAE,Middle East,21.22,71.26,63.52,90.6,57.25,Low
+2030,UAE,Middle East,64.79,77.4,42.31,88.83,56.1,High
+2031,UAE,Middle East,73.09,27.99,72.93,74.05,31.08,Medium
+2032,UAE,Middle East,32.04,55.22,22.94,42.34,20.26,High
+2033,UAE,Middle East,52.9,62.8,27.73,54.64,31.58,Low
+2034,UAE,Middle East,41.94,55.04,42.84,83.54,33.27,Low
+2035,UAE,Middle East,59.97,11.85,80.17,41.67,26.76,Low
+2036,UAE,Middle East,61.04,32.85,69.36,52.77,23.79,High
+2037,UAE,Middle East,70.4,20.9,62.5,43.85,64.61,Medium
+2038,UAE,Middle East,46.4,71.44,65.09,75.4,25.99,Medium
+2039,UAE,Middle East,30.31,55.66,21.36,77.93,88.36,Medium
+2040,UAE,Middle East,42.52,52.09,40.27,74.03,21.96,Medium
+2041,UAE,Middle East,25.85,45.1,34.19,65.04,29.38,High
+2042,UAE,Middle East,22.66,48.89,50.16,62.04,64.32,High
+2043,UAE,Middle East,37.55,44.99,76.26,75.27,52.25,Low
+2044,UAE,Middle East,43.28,71.75,48.31,69.34,28.12,High
+2045,UAE,Middle East,25.73,55.26,78.6,49.6,25.55,High
+2046,UAE,Middle East,34.61,63.88,55.86,55.79,61.53,Low
+2047,UAE,Middle East,31.84,38.93,44.02,75.33,35.7,High
+2048,UAE,Middle East,64.94,24.54,83.64,35.65,70.44,Medium
+2049,UAE,Middle East,49.54,79.72,50.1,62.44,44.08,High
+2050,UAE,Middle East,15.65,27.55,38.19,54.16,36.01,Medium
+2000,Saudi Arabia,Middle East,63.81,77.43,58.15,61.84,47.04,Low
+2001,Saudi Arabia,Middle East,42.95,49.53,84.75,32.83,38.65,Low
+2002,Saudi Arabia,Middle East,46.32,56.29,39.65,83.14,39.12,High
+2003,Saudi Arabia,Middle East,42.99,54.12,32.41,56.19,60.0,Medium
+2004,Saudi Arabia,Middle East,46.85,56.91,79.88,38.92,89.77,Medium
+2005,Saudi Arabia,Middle East,22.84,19.05,25.73,41.48,73.06,Medium
+2006,Saudi Arabia,Middle East,21.92,10.77,76.07,35.12,56.16,Low
+2007,Saudi Arabia,Middle East,60.86,63.41,49.07,63.38,26.08,Low
+2008,Saudi Arabia,Middle East,64.8,68.32,22.03,58.17,70.37,Medium
+2009,Saudi Arabia,Middle East,69.34,31.16,23.84,59.79,50.29,Medium
+2010,Saudi Arabia,Middle East,69.69,36.7,46.28,74.2,66.27,Medium
+2011,Saudi Arabia,Middle East,59.73,13.61,39.04,54.81,67.92,High
+2012,Saudi Arabia,Middle East,50.14,64.25,29.83,75.78,37.58,Medium
+2013,Saudi Arabia,Middle East,46.0,21.19,59.44,30.83,61.41,High
+2014,Saudi Arabia,Middle East,17.79,48.52,84.4,32.16,77.21,High
+2015,Saudi Arabia,Middle East,73.05,28.61,83.33,81.51,62.88,Medium
+2016,Saudi Arabia,Middle East,18.66,49.58,65.18,68.94,28.01,Low
+2017,Saudi Arabia,Middle East,72.45,56.2,55.15,89.15,89.98,High
+2018,Saudi Arabia,Middle East,44.64,69.58,48.05,83.25,20.4,Low
+2019,Saudi Arabia,Middle East,62.41,51.5,37.62,88.5,54.11,Low
+2020,Saudi Arabia,Middle East,30.44,37.78,28.54,45.51,40.31,High
+2021,Saudi Arabia,Middle East,28.53,12.72,79.63,64.9,20.66,High
+2022,Saudi Arabia,Middle East,67.7,40.34,30.92,70.37,58.66,Low
+2023,Saudi Arabia,Middle East,33.34,46.71,67.84,68.17,75.13,Low
+2024,Saudi Arabia,Middle East,56.65,28.27,36.7,81.07,38.46,Medium
+2025,Saudi Arabia,Middle East,23.18,23.75,41.31,91.52,38.89,Medium
+2026,Saudi Arabia,Middle East,70.17,36.58,77.58,56.25,43.89,High
+2027,Saudi Arabia,Middle East,70.82,53.5,52.61,83.98,23.43,Low
+2028,Saudi Arabia,Middle East,41.38,54.06,45.09,55.84,20.88,High
+2029,Saudi Arabia,Middle East,22.49,30.03,32.56,49.33,50.68,High
+2030,Saudi Arabia,Middle East,42.19,57.86,77.49,70.0,56.58,Low
+2031,Saudi Arabia,Middle East,66.17,55.31,68.95,77.02,73.42,Medium
+2032,Saudi Arabia,Middle East,71.52,19.13,32.98,89.44,42.24,Low
+2033,Saudi Arabia,Middle East,42.6,14.06,83.88,44.66,50.29,High
+2034,Saudi Arabia,Middle East,35.84,56.73,73.67,83.14,58.17,Medium
+2035,Saudi Arabia,Middle East,48.85,51.67,76.6,86.46,45.26,Medium
+2036,Saudi Arabia,Middle East,64.09,39.87,66.49,54.46,76.55,Medium
+2037,Saudi Arabia,Middle East,24.87,15.2,25.55,64.94,88.76,Medium
+2038,Saudi Arabia,Middle East,62.4,28.72,78.88,30.01,41.45,Medium
+2039,Saudi Arabia,Middle East,30.33,57.0,68.95,54.87,56.42,High
+2040,Saudi Arabia,Middle East,21.71,29.32,27.97,78.25,45.54,Low
+2041,Saudi Arabia,Middle East,29.58,12.69,60.27,76.67,35.56,Medium
+2042,Saudi Arabia,Middle East,28.93,21.99,37.12,44.81,88.51,Low
+2043,Saudi Arabia,Middle East,69.11,17.83,66.65,75.81,50.33,Low
+2044,Saudi Arabia,Middle East,66.91,18.52,32.7,74.58,89.19,Low
+2045,Saudi Arabia,Middle East,54.34,47.18,30.33,68.84,22.18,Medium
+2046,Saudi Arabia,Middle East,56.44,10.65,39.73,74.07,56.49,High
+2047,Saudi Arabia,Middle East,73.47,25.93,30.56,51.94,39.17,Low
+2048,Saudi Arabia,Middle East,71.97,78.15,33.39,56.11,37.09,Medium
+2049,Saudi Arabia,Middle East,41.56,57.28,76.44,81.45,27.67,Low
+2050,Saudi Arabia,Middle East,54.59,58.23,52.16,65.59,67.74,Low
+2000,Vietnam,Southeast Asia,72.81,52.25,25.9,71.5,69.57,High
+2001,Vietnam,Southeast Asia,45.82,72.35,79.9,47.46,70.58,Medium
+2002,Vietnam,Southeast Asia,63.73,39.56,24.5,34.08,22.11,High
+2003,Vietnam,Southeast Asia,49.73,77.25,79.93,34.26,25.03,Medium
+2004,Vietnam,Southeast Asia,68.04,17.59,70.45,80.75,70.3,Low
+2005,Vietnam,Southeast Asia,33.16,51.89,84.53,51.61,67.28,High
+2006,Vietnam,Southeast Asia,38.07,20.64,23.86,41.26,81.17,High
+2007,Vietnam,Southeast Asia,43.08,37.68,27.21,57.4,35.37,High
+2008,Vietnam,Southeast Asia,69.93,18.21,78.88,39.32,29.03,High
+2009,Vietnam,Southeast Asia,18.58,76.28,75.74,50.49,70.66,Low
+2010,Vietnam,Southeast Asia,36.61,35.61,32.55,74.58,53.96,High
+2011,Vietnam,Southeast Asia,62.48,64.47,43.7,36.49,59.81,High
+2012,Vietnam,Southeast Asia,30.02,45.2,52.83,80.87,64.99,High
+2013,Vietnam,Southeast Asia,22.8,55.64,84.34,55.69,82.94,Low
+2014,Vietnam,Southeast Asia,53.98,16.48,54.74,70.54,67.98,Medium
+2015,Vietnam,Southeast Asia,34.79,37.94,57.75,68.75,30.33,High
+2016,Vietnam,Southeast Asia,20.57,30.29,21.59,63.18,64.27,Medium
+2017,Vietnam,Southeast Asia,57.04,43.41,40.33,70.96,49.37,Medium
+2018,Vietnam,Southeast Asia,31.8,66.17,46.28,36.46,63.59,Medium
+2019,Vietnam,Southeast Asia,71.8,16.69,68.19,60.19,79.08,Medium
+2020,Vietnam,Southeast Asia,36.05,43.84,57.94,92.15,31.15,Medium
+2021,Vietnam,Southeast Asia,39.58,73.78,84.1,90.31,43.7,Low
+2022,Vietnam,Southeast Asia,35.59,14.7,84.33,67.4,40.22,Medium
+2023,Vietnam,Southeast Asia,73.12,50.39,48.98,41.83,38.79,Low
+2024,Vietnam,Southeast Asia,22.7,19.67,66.16,66.21,78.5,Medium
+2025,Vietnam,Southeast Asia,64.63,32.82,41.57,39.48,35.7,High
+2026,Vietnam,Southeast Asia,48.04,42.38,71.19,47.08,73.94,Low
+2027,Vietnam,Southeast Asia,33.76,74.64,46.42,79.41,27.55,Medium
+2028,Vietnam,Southeast Asia,59.33,56.73,57.06,37.55,75.19,Medium
+2029,Vietnam,Southeast Asia,19.68,36.95,83.49,69.1,39.08,High
+2030,Vietnam,Southeast Asia,53.53,62.94,39.48,34.95,84.27,High
+2031,Vietnam,Southeast Asia,59.9,24.38,63.47,72.91,22.18,High
+2032,Vietnam,Southeast Asia,16.3,77.87,76.83,66.89,50.99,High
+2033,Vietnam,Southeast Asia,63.39,38.93,44.33,68.67,85.42,Low
+2034,Vietnam,Southeast Asia,73.4,30.79,60.11,40.03,30.17,High
+2035,Vietnam,Southeast Asia,66.11,44.92,80.82,58.79,79.65,Medium
+2036,Vietnam,Southeast Asia,31.4,77.99,41.47,68.4,54.47,Medium
+2037,Vietnam,Southeast Asia,63.51,76.09,67.25,74.52,36.01,Low
+2038,Vietnam,Southeast Asia,15.35,65.59,41.91,54.62,57.8,Medium
+2039,Vietnam,Southeast Asia,73.35,63.25,77.32,72.27,48.77,Low
+2040,Vietnam,Southeast Asia,18.77,45.99,54.94,43.13,62.08,Medium
+2041,Vietnam,Southeast Asia,21.21,67.55,57.3,76.41,67.85,Medium
+2042,Vietnam,Southeast Asia,34.21,37.97,24.3,78.54,23.92,High
+2043,Vietnam,Southeast Asia,38.32,37.98,47.99,74.22,76.58,Medium
+2044,Vietnam,Southeast Asia,72.7,69.9,41.16,67.67,42.44,Medium
+2045,Vietnam,Southeast Asia,64.13,65.02,38.85,79.52,38.23,High
+2046,Vietnam,Southeast Asia,50.03,13.81,81.62,60.27,59.85,Medium
+2047,Vietnam,Southeast Asia,51.66,21.51,36.26,54.55,65.08,Medium
+2048,Vietnam,Southeast Asia,46.51,71.41,84.54,77.51,86.55,Low
+2049,Vietnam,Southeast Asia,47.86,21.38,48.0,30.69,83.33,Medium
+2050,Vietnam,Southeast Asia,36.11,40.6,62.62,48.35,55.25,Low
+2000,Indonesia,Southeast Asia,71.96,15.11,83.43,33.14,88.32,Medium
+2001,Indonesia,Southeast Asia,40.3,33.45,81.11,38.32,78.42,Medium
+2002,Indonesia,Southeast Asia,56.79,50.01,38.58,41.43,27.95,High
+2003,Indonesia,Southeast Asia,66.98,63.1,21.22,80.08,41.76,Medium
+2004,Indonesia,Southeast Asia,57.56,69.09,84.98,32.12,20.97,High
+2005,Indonesia,Southeast Asia,61.51,27.66,68.33,58.3,73.79,Medium
+2006,Indonesia,Southeast Asia,37.31,30.63,28.01,85.74,79.59,High
+2007,Indonesia,Southeast Asia,20.56,75.18,33.91,92.19,24.4,Low
+2008,Indonesia,Southeast Asia,28.56,51.96,37.62,68.14,38.18,Low
+2009,Indonesia,Southeast Asia,32.06,74.94,65.41,49.56,74.53,Low
+2010,Indonesia,Southeast Asia,22.4,20.25,82.04,75.11,30.13,Low
+2011,Indonesia,Southeast Asia,23.99,16.48,32.07,92.44,71.76,Low
+2012,Indonesia,Southeast Asia,38.16,77.52,57.83,85.94,20.89,High
+2013,Indonesia,Southeast Asia,35.29,16.29,72.17,49.45,84.55,Medium
+2014,Indonesia,Southeast Asia,73.12,24.33,73.78,74.8,39.51,Low
+2015,Indonesia,Southeast Asia,47.14,72.13,26.91,66.15,88.64,High
+2016,Indonesia,Southeast Asia,52.72,42.21,30.98,57.67,76.78,Low
+2017,Indonesia,Southeast Asia,24.23,56.33,61.12,71.03,33.66,High
+2018,Indonesia,Southeast Asia,72.76,48.05,70.34,68.44,24.64,High
+2019,Indonesia,Southeast Asia,54.77,14.67,57.47,83.49,81.07,Medium
+2020,Indonesia,Southeast Asia,51.17,36.19,36.15,70.15,31.88,High
+2021,Indonesia,Southeast Asia,47.22,41.36,65.79,72.39,22.19,High
+2022,Indonesia,Southeast Asia,33.77,40.08,38.75,80.29,67.29,High
+2023,Indonesia,Southeast Asia,20.59,13.28,77.88,64.98,52.16,High
+2024,Indonesia,Southeast Asia,72.28,40.68,21.09,32.4,56.04,Low
+2025,Indonesia,Southeast Asia,72.58,44.4,30.52,83.91,48.69,High
+2026,Indonesia,Southeast Asia,40.89,76.13,64.66,59.45,44.26,Medium
+2027,Indonesia,Southeast Asia,15.99,17.21,20.03,61.47,64.14,Low
+2028,Indonesia,Southeast Asia,48.96,25.23,64.59,88.48,38.17,Medium
+2029,Indonesia,Southeast Asia,22.49,73.26,22.72,46.51,26.4,High
+2030,Indonesia,Southeast Asia,27.55,33.69,63.84,48.24,85.17,Low
+2031,Indonesia,Southeast Asia,35.85,29.21,45.6,52.8,33.11,Medium
+2032,Indonesia,Southeast Asia,33.55,70.1,44.67,44.54,51.03,High
+2033,Indonesia,Southeast Asia,23.38,42.76,44.27,37.64,53.89,Medium
+2034,Indonesia,Southeast Asia,38.93,46.04,48.44,40.44,36.58,Low
+2035,Indonesia,Southeast Asia,33.23,13.42,74.52,55.27,62.92,Low
+2036,Indonesia,Southeast Asia,19.78,41.7,54.21,54.17,48.25,High
+2037,Indonesia,Southeast Asia,35.15,30.62,35.46,91.92,71.08,Medium
+2038,Indonesia,Southeast Asia,55.24,37.82,27.11,78.65,37.05,Medium
+2039,Indonesia,Southeast Asia,28.33,17.21,35.36,72.17,59.83,Low
+2040,Indonesia,Southeast Asia,37.9,42.18,43.04,83.27,61.98,Low
+2041,Indonesia,Southeast Asia,32.37,17.57,81.69,76.3,53.99,High
+2042,Indonesia,Southeast Asia,34.55,67.41,36.95,60.58,62.7,Medium
+2043,Indonesia,Southeast Asia,68.9,56.13,25.93,85.93,80.76,High
+2044,Indonesia,Southeast Asia,50.8,25.39,37.48,89.68,68.77,Low
+2045,Indonesia,Southeast Asia,48.1,62.22,20.74,84.69,85.24,High
+2046,Indonesia,Southeast Asia,71.95,17.13,75.55,82.07,53.18,Medium
+2047,Indonesia,Southeast Asia,65.37,18.28,33.62,75.5,29.23,Low
+2048,Indonesia,Southeast Asia,57.53,64.14,81.2,34.87,33.05,High
+2049,Indonesia,Southeast Asia,42.04,76.47,69.98,74.28,40.54,Medium
+2050,Indonesia,Southeast Asia,26.96,62.14,55.07,60.94,84.12,Medium
+2000,Bangladesh,South Asia,64.98,70.35,27.14,77.85,64.2,High
+2001,Bangladesh,South Asia,46.28,79.7,56.47,79.54,45.62,Low
+2002,Bangladesh,South Asia,17.9,51.01,76.5,89.86,39.25,Medium
+2003,Bangladesh,South Asia,23.2,39.1,65.12,35.95,31.3,Low
+2004,Bangladesh,South Asia,54.16,44.17,78.84,72.3,86.98,High
+2005,Bangladesh,South Asia,51.23,60.52,63.74,84.04,67.75,High
+2006,Bangladesh,South Asia,28.27,31.22,45.39,79.07,86.45,High
+2007,Bangladesh,South Asia,53.02,64.37,77.76,36.92,69.13,Medium
+2008,Bangladesh,South Asia,47.78,16.86,71.64,78.87,73.47,Low
+2009,Bangladesh,South Asia,23.13,26.53,36.59,41.85,73.4,Low
+2010,Bangladesh,South Asia,45.35,77.43,83.85,46.67,21.5,High
+2011,Bangladesh,South Asia,20.73,29.12,80.52,83.64,28.4,High
+2012,Bangladesh,South Asia,35.58,26.88,70.28,63.01,59.21,High
+2013,Bangladesh,South Asia,20.71,23.84,34.13,46.36,31.6,Low
+2014,Bangladesh,South Asia,26.09,68.52,29.86,83.05,87.2,Medium
+2015,Bangladesh,South Asia,57.16,68.18,31.47,62.83,20.84,Low
+2016,Bangladesh,South Asia,69.95,43.29,63.01,61.72,34.62,High
+2017,Bangladesh,South Asia,49.63,66.35,47.83,34.97,55.0,Low
+2018,Bangladesh,South Asia,17.94,31.18,62.03,53.64,58.31,Medium
+2019,Bangladesh,South Asia,32.71,68.94,46.26,38.09,66.49,Low
+2020,Bangladesh,South Asia,40.53,27.68,38.39,73.17,63.85,Low
+2021,Bangladesh,South Asia,74.49,78.66,77.53,57.0,68.09,Low
+2022,Bangladesh,South Asia,48.8,47.23,39.92,62.9,29.72,Medium
+2023,Bangladesh,South Asia,62.65,79.29,74.8,56.96,85.82,Medium
+2024,Bangladesh,South Asia,63.62,49.04,39.97,50.11,81.73,High
+2025,Bangladesh,South Asia,57.78,79.24,79.69,55.55,36.43,Medium
+2026,Bangladesh,South Asia,57.52,46.94,51.48,56.31,60.53,Low
+2027,Bangladesh,South Asia,22.87,79.22,59.78,81.13,46.66,Low
+2028,Bangladesh,South Asia,51.37,32.54,60.24,90.43,55.93,Medium
+2029,Bangladesh,South Asia,28.82,43.83,81.44,47.75,86.87,Low
+2030,Bangladesh,South Asia,45.02,22.79,21.84,59.96,75.74,High
+2031,Bangladesh,South Asia,41.02,48.74,38.43,91.06,31.48,High
+2032,Bangladesh,South Asia,36.7,42.01,46.38,85.27,41.25,High
+2033,Bangladesh,South Asia,51.37,21.46,32.92,73.93,26.55,Medium
+2034,Bangladesh,South Asia,63.22,66.89,21.6,76.47,30.61,Low
+2035,Bangladesh,South Asia,25.84,28.07,65.12,56.43,83.9,High
+2036,Bangladesh,South Asia,68.18,39.13,70.06,46.41,63.73,Low
+2037,Bangladesh,South Asia,67.32,10.29,78.66,69.27,27.77,Medium
+2038,Bangladesh,South Asia,27.46,25.42,73.5,50.41,23.41,Medium
+2039,Bangladesh,South Asia,44.15,69.04,72.3,76.49,87.68,Low
+2040,Bangladesh,South Asia,20.6,22.79,43.93,73.65,21.04,High
+2041,Bangladesh,South Asia,61.06,53.42,84.57,71.1,61.34,Low
+2042,Bangladesh,South Asia,23.47,35.17,31.55,54.53,34.57,High
+2043,Bangladesh,South Asia,39.3,79.51,37.99,49.33,23.36,High
+2044,Bangladesh,South Asia,21.53,16.97,83.82,39.02,80.41,Low
+2045,Bangladesh,South Asia,32.57,58.72,41.37,94.77,46.43,Low
+2046,Bangladesh,South Asia,44.46,11.66,60.87,84.09,88.38,Low
+2047,Bangladesh,South Asia,34.63,48.0,57.02,94.87,22.44,Low
+2048,Bangladesh,South Asia,69.61,24.23,59.91,33.29,72.09,Low
+2049,Bangladesh,South Asia,53.79,22.91,50.5,34.46,66.05,Low
+2050,Bangladesh,South Asia,27.83,55.15,70.59,65.67,40.84,Medium
+2000,Mexico,North America,21.43,19.66,59.38,79.93,68.75,Low
+2001,Mexico,North America,32.98,70.88,32.79,31.11,29.29,High
+2002,Mexico,North America,18.53,10.92,43.63,68.86,58.01,Low
+2003,Mexico,North America,61.2,32.47,78.0,87.84,78.73,Low
+2004,Mexico,North America,69.32,44.21,21.77,64.03,41.84,High
+2005,Mexico,North America,58.86,20.04,52.94,71.36,25.55,High
+2006,Mexico,North America,45.39,48.38,66.77,30.13,43.16,High
+2007,Mexico,North America,50.86,68.22,46.89,78.17,67.88,Low
+2008,Mexico,North America,66.59,25.82,70.51,41.99,25.62,Low
+2009,Mexico,North America,23.89,52.63,71.99,84.0,74.5,High
+2010,Mexico,North America,64.19,16.27,68.42,77.1,20.13,Low
+2011,Mexico,North America,22.38,67.45,64.92,67.28,54.59,High
+2012,Mexico,North America,25.68,10.05,60.79,62.45,69.24,Low
+2013,Mexico,North America,48.59,16.34,77.83,61.89,35.06,High
+2014,Mexico,North America,58.18,67.18,60.94,30.35,74.2,Low
+2015,Mexico,North America,45.57,48.74,34.82,36.31,75.34,High
+2016,Mexico,North America,42.03,60.04,42.77,42.63,86.49,Low
+2017,Mexico,North America,62.39,59.97,51.28,75.08,29.25,Medium
+2018,Mexico,North America,43.4,37.91,40.67,77.4,82.72,High
+2019,Mexico,North America,31.4,20.51,66.57,34.11,63.17,High
+2020,Mexico,North America,59.6,57.47,56.14,39.84,29.34,High
+2021,Mexico,North America,64.8,58.47,51.41,37.96,87.57,Low
+2022,Mexico,North America,69.24,37.9,26.51,42.32,89.85,High
+2023,Mexico,North America,25.8,29.17,31.84,61.07,27.23,High
+2024,Mexico,North America,28.74,25.64,66.2,59.83,37.53,Medium
+2025,Mexico,North America,49.39,64.16,33.06,33.92,32.59,Low
+2026,Mexico,North America,45.44,24.06,69.95,48.05,43.44,High
+2027,Mexico,North America,46.03,37.01,39.22,74.79,89.06,Low
+2028,Mexico,North America,47.53,61.86,57.52,57.95,74.95,Medium
+2029,Mexico,North America,69.7,47.12,22.31,33.27,78.72,Low
+2030,Mexico,North America,55.34,36.38,83.54,84.61,62.18,Low
+2031,Mexico,North America,51.11,72.91,46.72,47.87,63.63,Medium
+2032,Mexico,North America,71.9,52.63,75.9,76.4,87.5,Medium
+2033,Mexico,North America,74.17,20.22,47.66,65.46,84.3,Medium
+2034,Mexico,North America,65.67,48.61,41.94,88.91,48.96,High
+2035,Mexico,North America,45.68,45.18,79.98,31.56,43.84,Low
+2036,Mexico,North America,52.81,44.06,80.16,52.58,85.65,Medium
+2037,Mexico,North America,67.13,77.42,78.65,36.55,26.56,Low
+2038,Mexico,North America,71.15,23.87,67.87,93.86,89.79,High
+2039,Mexico,North America,36.21,79.59,37.72,50.88,84.73,Low
+2040,Mexico,North America,16.06,47.53,80.28,62.49,78.12,High
+2041,Mexico,North America,69.02,24.44,59.82,61.65,65.61,Low
+2042,Mexico,North America,19.71,73.35,34.13,34.22,46.33,High
+2043,Mexico,North America,35.54,44.69,51.95,32.36,28.77,Low
+2044,Mexico,North America,19.69,77.96,54.04,60.08,47.67,Medium
+2045,Mexico,North America,40.85,41.17,54.84,88.04,43.75,Medium
+2046,Mexico,North America,21.29,31.1,21.69,86.4,48.6,High
+2047,Mexico,North America,25.8,49.96,67.02,91.44,76.55,High
+2048,Mexico,North America,23.56,13.47,78.13,38.02,68.18,Medium
+2049,Mexico,North America,49.58,28.68,67.95,39.42,38.58,High
+2050,Mexico,North America,20.07,35.42,64.32,32.18,32.05,High
+2000,Canada,North America,46.67,10.11,29.33,71.66,35.44,Low
+2001,Canada,North America,43.57,35.15,78.35,85.4,31.1,Low
+2002,Canada,North America,63.47,70.59,78.17,43.44,74.96,High
+2003,Canada,North America,40.97,48.87,20.45,93.84,20.93,Medium
+2004,Canada,North America,62.42,21.85,45.02,35.04,32.72,Medium
+2005,Canada,North America,27.15,27.46,60.11,88.36,47.71,High
+2006,Canada,North America,54.15,27.85,79.08,85.7,89.99,High
+2007,Canada,North America,15.32,76.99,40.83,80.57,70.1,Low
+2008,Canada,North America,65.75,35.1,34.84,35.8,43.02,High
+2009,Canada,North America,25.37,54.54,21.85,44.99,55.82,High
+2010,Canada,North America,67.89,43.07,73.95,53.52,36.26,Medium
+2011,Canada,North America,23.02,44.71,71.83,72.59,57.09,Medium
+2012,Canada,North America,55.64,48.27,78.64,67.64,30.52,Medium
+2013,Canada,North America,45.51,25.16,49.69,84.82,50.66,High
+2014,Canada,North America,59.54,78.18,32.59,80.78,54.0,Medium
+2015,Canada,North America,71.05,50.56,79.9,58.56,71.19,High
+2016,Canada,North America,46.49,33.94,60.85,36.56,47.05,Low
+2017,Canada,North America,37.48,60.64,82.61,69.97,63.95,Low
+2018,Canada,North America,56.02,66.68,33.04,46.18,45.4,Low
+2019,Canada,North America,38.92,71.63,46.69,33.76,44.93,Medium
+2020,Canada,North America,67.06,52.45,41.47,89.82,87.78,Medium
+2021,Canada,North America,51.89,70.41,23.84,73.38,34.67,Low
+2022,Canada,North America,61.96,70.45,45.87,57.61,31.97,Medium
+2023,Canada,North America,65.0,45.57,60.67,68.78,79.28,Low
+2024,Canada,North America,56.62,11.8,80.05,67.0,26.97,Low
+2025,Canada,North America,64.96,42.06,39.46,44.48,27.86,Medium
+2026,Canada,North America,51.36,23.88,74.5,51.95,79.09,High
+2027,Canada,North America,59.62,29.33,29.4,68.53,61.31,Low
+2028,Canada,North America,71.93,25.35,40.02,66.75,51.73,Low
+2029,Canada,North America,70.45,57.15,67.84,79.05,53.07,High
+2030,Canada,North America,20.22,36.49,70.35,86.73,62.7,Low
+2031,Canada,North America,67.86,29.01,58.3,55.13,75.46,Medium
+2032,Canada,North America,51.2,33.71,40.65,88.04,66.96,Medium
+2033,Canada,North America,18.7,47.78,49.3,80.99,86.38,Low
+2034,Canada,North America,72.19,56.94,72.24,69.47,72.36,Low
+2035,Canada,North America,51.34,54.35,61.96,49.38,66.67,High
+2036,Canada,North America,30.36,52.52,51.42,56.9,66.52,High
+2037,Canada,North America,74.3,66.95,52.06,88.24,52.87,High
+2038,Canada,North America,71.26,21.03,67.85,90.39,21.59,Medium
+2039,Canada,North America,73.73,27.08,75.84,66.26,76.92,Medium
+2040,Canada,North America,30.13,69.1,51.23,56.28,73.09,High
+2041,Canada,North America,56.35,13.04,57.74,81.9,70.57,Low
+2042,Canada,North America,37.24,10.33,82.06,34.19,39.87,Medium
+2043,Canada,North America,32.78,28.78,66.75,66.69,36.45,High
+2044,Canada,North America,40.84,34.0,81.72,79.05,87.45,High
+2045,Canada,North America,32.97,71.5,61.75,75.22,65.67,High
+2046,Canada,North America,19.91,60.34,74.94,42.43,85.3,Low
+2047,Canada,North America,35.19,36.04,54.95,35.73,38.7,Medium
+2048,Canada,North America,59.52,38.36,75.95,82.02,80.34,Medium
+2049,Canada,North America,29.63,43.1,43.41,70.68,27.94,Low
+2050,Canada,North America,55.13,61.4,34.87,79.66,86.05,Medium
+2000,Australia,Oceania,39.53,54.51,82.88,73.73,52.57,Medium
+2001,Australia,Oceania,29.82,36.34,81.6,64.05,80.03,Medium
+2002,Australia,Oceania,45.07,34.5,61.93,33.76,32.53,Low
+2003,Australia,Oceania,31.95,38.68,58.77,65.95,40.1,Low
+2004,Australia,Oceania,52.72,49.4,72.45,64.45,59.05,Medium
+2005,Australia,Oceania,72.43,74.16,43.33,57.73,69.11,Low
+2006,Australia,Oceania,28.3,71.38,21.79,45.55,67.73,High
+2007,Australia,Oceania,23.21,48.93,29.71,64.78,20.43,High
+2008,Australia,Oceania,54.0,35.17,57.83,69.08,38.53,Medium
+2009,Australia,Oceania,17.04,16.7,42.46,49.68,48.59,Medium
+2010,Australia,Oceania,55.14,77.48,69.46,36.99,51.86,Low
+2011,Australia,Oceania,31.89,41.58,82.0,52.17,86.76,High
+2012,Australia,Oceania,33.44,22.25,53.61,88.82,41.98,High
+2013,Australia,Oceania,62.03,69.57,43.77,93.33,86.45,Low
+2014,Australia,Oceania,61.56,65.43,75.6,46.97,34.5,Low
+2015,Australia,Oceania,35.23,72.98,62.57,54.36,86.06,High
+2016,Australia,Oceania,23.92,64.09,24.18,39.96,60.83,High
+2017,Australia,Oceania,30.28,17.53,39.49,90.39,87.12,High
+2018,Australia,Oceania,44.57,64.26,35.11,62.53,63.4,High
+2019,Australia,Oceania,39.88,40.94,71.67,41.42,46.46,Low
+2020,Australia,Oceania,26.29,56.13,68.55,61.43,55.41,High
+2021,Australia,Oceania,66.79,65.45,61.89,87.01,74.05,Medium
+2022,Australia,Oceania,51.09,21.82,52.06,86.01,24.31,Low
+2023,Australia,Oceania,57.69,65.3,37.73,50.8,46.0,High
+2024,Australia,Oceania,28.62,79.37,84.57,43.04,21.36,Low
+2025,Australia,Oceania,72.8,74.82,84.06,76.68,25.98,Medium
+2026,Australia,Oceania,52.19,74.57,41.49,73.44,35.66,Medium
+2027,Australia,Oceania,51.89,27.62,53.82,50.33,62.78,Medium
+2028,Australia,Oceania,20.75,30.01,24.18,67.16,76.04,High
+2029,Australia,Oceania,22.12,42.34,38.82,53.32,27.26,Medium
+2030,Australia,Oceania,58.26,33.52,54.69,63.72,33.14,High
+2031,Australia,Oceania,64.16,57.46,26.49,43.3,39.24,Low
+2032,Australia,Oceania,47.64,63.44,32.86,54.99,33.5,High
+2033,Australia,Oceania,22.46,21.71,47.52,30.65,35.21,Low
+2034,Australia,Oceania,20.27,32.02,60.41,63.45,44.59,High
+2035,Australia,Oceania,29.06,60.41,69.48,67.74,39.35,Low
+2036,Australia,Oceania,26.36,58.22,58.43,92.01,20.76,Medium
+2037,Australia,Oceania,72.75,72.88,62.66,38.02,55.87,Low
+2038,Australia,Oceania,34.29,62.88,30.65,86.97,60.6,High
+2039,Australia,Oceania,15.06,61.69,71.12,46.14,77.47,High
+2040,Australia,Oceania,39.56,59.43,67.52,34.79,67.36,Low
+2041,Australia,Oceania,59.48,66.13,47.24,51.2,60.65,High
+2042,Australia,Oceania,66.36,53.52,29.54,33.0,75.39,Low
+2043,Australia,Oceania,37.37,54.03,82.45,66.78,58.38,High
+2044,Australia,Oceania,65.88,30.97,50.89,69.95,23.13,Medium
+2045,Australia,Oceania,33.2,23.09,72.47,33.9,32.72,High
+2046,Australia,Oceania,69.33,11.62,73.48,64.91,22.46,Medium
+2047,Australia,Oceania,63.43,44.13,58.28,75.05,50.26,High
+2048,Australia,Oceania,70.53,74.71,26.1,81.14,88.63,Medium
+2049,Australia,Oceania,28.1,28.33,76.04,81.91,60.25,Low
+2050,Australia,Oceania,20.3,44.37,76.79,69.28,71.05,Low
+2000,South Korea,East Asia,44.58,10.82,53.56,94.48,56.6,Low
+2001,South Korea,East Asia,41.46,67.83,81.59,78.2,77.63,High
+2002,South Korea,East Asia,59.03,33.92,83.93,72.1,76.95,Low
+2003,South Korea,East Asia,43.33,54.02,83.4,85.02,73.86,Low
+2004,South Korea,East Asia,51.58,76.23,46.86,33.07,46.68,High
+2005,South Korea,East Asia,72.74,45.99,48.0,79.5,80.55,Medium
+2006,South Korea,East Asia,26.6,45.15,66.19,93.83,82.98,Low
+2007,South Korea,East Asia,69.17,78.19,21.14,77.1,51.42,High
+2008,South Korea,East Asia,44.05,42.68,80.96,40.19,27.47,Low
+2009,South Korea,East Asia,25.32,38.65,66.49,90.94,66.0,Low
+2010,South Korea,East Asia,22.89,44.53,71.08,74.73,79.71,High
+2011,South Korea,East Asia,35.03,17.96,35.11,70.74,53.94,High
+2012,South Korea,East Asia,71.81,31.03,21.35,92.9,23.5,High
+2013,South Korea,East Asia,34.42,74.17,20.12,66.83,48.07,Low
+2014,South Korea,East Asia,30.0,21.4,51.52,68.86,67.54,Medium
+2015,South Korea,East Asia,50.74,66.99,36.19,39.67,46.81,Medium
+2016,South Korea,East Asia,28.92,52.27,79.01,63.23,57.24,High
+2017,South Korea,East Asia,33.6,55.88,35.56,62.65,86.71,High
+2018,South Korea,East Asia,38.88,24.18,84.59,36.17,56.25,Medium
+2019,South Korea,East Asia,26.26,67.08,22.57,68.38,64.52,High
+2020,South Korea,East Asia,23.45,78.4,55.82,51.21,48.43,Low
+2021,South Korea,East Asia,34.08,54.98,62.25,55.36,51.87,High
+2022,South Korea,East Asia,17.56,58.61,20.78,78.26,86.5,Medium
+2023,South Korea,East Asia,23.78,23.27,60.86,64.22,85.72,High
+2024,South Korea,East Asia,43.3,51.96,78.27,72.08,40.3,Low
+2025,South Korea,East Asia,61.4,55.7,43.51,66.76,61.97,Medium
+2026,South Korea,East Asia,37.79,68.46,84.0,63.34,59.0,Low
+2027,South Korea,East Asia,53.13,19.62,70.17,46.56,70.3,Low
+2028,South Korea,East Asia,53.62,22.18,80.3,75.27,42.16,Low
+2029,South Korea,East Asia,59.03,15.17,71.69,84.75,64.59,Low
+2030,South Korea,East Asia,47.24,49.68,67.4,57.98,59.24,High
+2031,South Korea,East Asia,58.97,62.79,31.63,63.0,37.65,Low
+2032,South Korea,East Asia,17.49,62.92,72.01,58.97,70.02,Low
+2033,South Korea,East Asia,31.68,23.2,79.31,63.32,85.5,High
+2034,South Korea,East Asia,34.9,25.18,24.97,92.69,61.12,Medium
+2035,South Korea,East Asia,66.33,72.26,22.22,78.46,75.6,Low
+2036,South Korea,East Asia,27.29,20.03,73.29,59.55,33.69,Medium
+2037,South Korea,East Asia,25.47,66.56,62.63,53.9,87.13,Medium
+2038,South Korea,East Asia,73.54,57.47,83.18,38.32,69.12,Low
+2039,South Korea,East Asia,54.51,27.19,26.77,73.46,22.38,Medium
+2040,South Korea,East Asia,70.05,14.26,62.4,30.11,56.96,High
+2041,South Korea,East Asia,44.69,31.67,36.09,49.55,64.82,High
+2042,South Korea,East Asia,23.88,15.18,54.15,53.18,58.08,High
+2043,South Korea,East Asia,59.98,18.06,72.94,57.6,37.09,Low
+2044,South Korea,East Asia,16.57,18.6,79.47,60.63,32.28,High
+2045,South Korea,East Asia,73.66,16.42,37.01,67.33,29.41,High
+2046,South Korea,East Asia,64.26,16.6,33.53,89.31,67.12,Medium
+2047,South Korea,East Asia,53.76,36.35,22.01,36.37,75.37,Medium
+2048,South Korea,East Asia,20.83,63.71,45.32,61.6,67.36,Medium
+2049,South Korea,East Asia,64.65,78.32,28.46,34.92,83.99,Medium
+2050,South Korea,East Asia,40.84,68.11,80.2,82.11,50.09,Low
+2000,Malaysia,Southeast Asia,29.32,52.46,43.97,90.42,75.23,Low
+2001,Malaysia,Southeast Asia,41.35,36.86,56.77,46.11,82.21,High
+2002,Malaysia,Southeast Asia,34.37,38.12,45.39,34.63,33.23,High
+2003,Malaysia,Southeast Asia,42.26,74.29,55.19,70.37,47.32,Medium
+2004,Malaysia,Southeast Asia,15.43,74.78,23.36,85.11,63.28,Medium
+2005,Malaysia,Southeast Asia,52.41,21.23,43.62,33.35,39.48,Medium
+2006,Malaysia,Southeast Asia,58.76,39.84,72.75,77.34,80.27,High
+2007,Malaysia,Southeast Asia,73.68,55.16,66.92,61.5,38.36,Low
+2008,Malaysia,Southeast Asia,60.48,65.28,64.88,40.46,31.45,High
+2009,Malaysia,Southeast Asia,71.86,19.07,31.69,71.91,73.9,Low
+2010,Malaysia,Southeast Asia,25.52,61.19,40.42,89.84,59.34,Medium
+2011,Malaysia,Southeast Asia,16.8,28.49,35.58,68.83,73.93,Medium
+2012,Malaysia,Southeast Asia,38.44,73.34,36.71,39.35,88.49,High
+2013,Malaysia,Southeast Asia,20.55,14.96,78.24,59.16,83.5,Medium
+2014,Malaysia,Southeast Asia,29.02,49.39,84.31,50.53,38.83,Low
+2015,Malaysia,Southeast Asia,29.27,28.22,63.38,88.95,50.86,High
+2016,Malaysia,Southeast Asia,51.29,11.77,42.75,54.36,79.69,Medium
+2017,Malaysia,Southeast Asia,49.19,32.45,79.93,38.43,36.39,High
+2018,Malaysia,Southeast Asia,36.4,13.33,54.31,60.22,49.25,Medium
+2019,Malaysia,Southeast Asia,15.21,22.81,44.53,62.07,49.15,Medium
+2020,Malaysia,Southeast Asia,32.07,35.63,43.46,75.97,43.79,Medium
+2021,Malaysia,Southeast Asia,18.06,62.12,42.17,48.59,73.46,Medium
+2022,Malaysia,Southeast Asia,15.41,41.33,25.63,85.02,88.06,Low
+2023,Malaysia,Southeast Asia,26.78,29.98,48.56,43.68,65.75,Low
+2024,Malaysia,Southeast Asia,68.85,54.03,33.31,90.65,21.31,Low
+2025,Malaysia,Southeast Asia,27.65,14.56,25.04,41.52,44.04,High
+2026,Malaysia,Southeast Asia,30.35,77.19,40.87,73.35,38.08,High
+2027,Malaysia,Southeast Asia,50.46,37.39,53.91,65.88,89.91,High
+2028,Malaysia,Southeast Asia,40.73,72.95,51.72,89.14,77.06,High
+2029,Malaysia,Southeast Asia,38.43,39.56,72.71,89.11,40.66,High
+2030,Malaysia,Southeast Asia,20.19,52.01,33.13,42.97,32.99,Medium
+2031,Malaysia,Southeast Asia,45.2,62.97,69.5,41.06,68.19,Medium
+2032,Malaysia,Southeast Asia,71.36,68.44,20.63,70.45,74.04,Medium
+2033,Malaysia,Southeast Asia,43.33,60.95,52.75,85.37,53.29,Low
+2034,Malaysia,Southeast Asia,17.87,76.62,71.25,51.48,82.01,Low
+2035,Malaysia,Southeast Asia,22.73,30.58,25.39,63.15,58.85,Medium
+2036,Malaysia,Southeast Asia,59.4,60.03,25.62,75.33,51.59,Low
+2037,Malaysia,Southeast Asia,52.33,12.4,33.23,75.14,48.87,High
+2038,Malaysia,Southeast Asia,73.48,31.64,60.1,92.02,54.79,Low
+2039,Malaysia,Southeast Asia,37.14,18.98,60.54,46.38,31.25,Medium
+2040,Malaysia,Southeast Asia,38.59,41.77,37.34,66.38,81.45,Low
+2041,Malaysia,Southeast Asia,41.21,24.04,31.48,54.28,77.92,Medium
+2042,Malaysia,Southeast Asia,27.07,11.35,65.64,76.32,44.92,Medium
+2043,Malaysia,Southeast Asia,28.34,69.34,72.44,89.19,89.15,Low
+2044,Malaysia,Southeast Asia,21.59,16.28,51.18,88.94,23.75,Medium
+2045,Malaysia,Southeast Asia,28.34,79.03,23.63,65.01,81.8,Medium
+2046,Malaysia,Southeast Asia,43.84,32.86,80.92,91.96,58.83,Low
+2047,Malaysia,Southeast Asia,49.32,67.06,62.28,56.21,51.05,Low
+2048,Malaysia,Southeast Asia,36.13,39.25,55.49,67.31,27.89,Low
+2049,Malaysia,Southeast Asia,35.91,43.38,54.74,67.36,35.39,Low
+2050,Malaysia,Southeast Asia,50.8,75.07,83.44,80.8,66.98,Medium
